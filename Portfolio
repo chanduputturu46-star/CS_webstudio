@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chandra Sekhar | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family: Arial, sans-serif;
+      background:#0b172a;
+      color:#f4f4f4;
+      line-height:1.6;
+    }
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      padding:0 16px;
+    }
+    header{
+      padding:22px 0;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+    header h1{
+      font-size:22px;
+      letter-spacing:1px;
+    }
+    header span{
+      font-size:14px;
+      opacity:0.7;
+    }
+
+    .hero{
+      padding:40px 0 30px;
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:24px;
+    }
+    .hero-text{flex:1 1 260px;}
+    .hero-text h2{
+      font-size:28px;
+      margin-bottom:10px;
+    }
+    .hero-text p{
+      font-size:15px;
+      opacity:0.9;
+    }
+    .hero-btns{
+      margin-top:18px;
+    }
+    .btn{
+      display:inline-block;
+      padding:10px 20px;
+      border-radius:20px;
+      text-decoration:none;
+      font-size:14px;
+      margin-right:10px;
+      margin-bottom:8px;
+      border:1px solid #00d4ff;
+      color:#00d4ff;
+      transition:0.3s;
+    }
+    .btn.primary{
+      background:#00d4ff;
+      color:#0b172a;
+    }
+    .btn:hover{
+      transform:translateY(-2px);
+      opacity:0.9;
+    }
+
+    .hero-img{
+      flex:0 0 160px;
+      text-align:center;
+    }
+    .hero-img img{
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      object-fit:cover;
+      border:4px solid #00d4ff;
+    }
+
+    section{
+      padding:28px 0;
+      border-top:1px solid rgba(255,255,255,0.08);
+    }
+    section h3{
+      font-size:20px;
+      margin-bottom:10px;
+    }
+    .text-muted{opacity:0.8;font-size:14px;margin-bottom:10px;}
+
+    .skills-list span{
+      display:inline-block;
+      border:1px solid rgba(255,255,255,0.3);
+      border-radius:16px;
+      padding:6px 12px;
+      font-size:13px;
+      margin:4px;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+      gap:16px;
+      margin-top:10px;
+    }
+    .project-card{
+      background:#111b30;
+      padding:14px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    .project-card h4{
+      margin-bottom:6px;
+      font-size:16px;
+    }
+    .project-card p{
+      font-size:13px;
+      opacity:0.85;
+      margin-bottom:8px;
+    }
+    .project-card a{
+      font-size:13px;
+      color:#00d4ff;
+      text-decoration:none;
+    }
+
+    .contact-item{
+      font-size:14px;
+      margin-bottom:6px;
+    }
+    .contact-item a{
+      color:#00d4ff;
+      text-decoration:none;
+    }
+
+    footer{
+      text-align:center;
+      font-size:12px;
+      padding:12px 0 20px;
+      opacity:0.7;
+    }
+
+    @media(max-width:600px){
+      .hero{padding-top:28px;}
+      .hero-text h2{font-size:24px;}
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <div>
+      <h1>CS Web Studio</h1>
+      <span>Portfolio of Chandra Sekhar</span>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm Chandra Sekhar 👋</h2>
+      <p>
+        I am a web designer and Python learner.  
+        I create simple and clean websites, link-in-bio pages and small business pages.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <!-- ఇక్కడ నీ photo link పెట్టుకో -->
+      <img src="https://i.ibb.co/2vCQ0xC/default-profile.png" alt="Profile">
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h3>About Me</h3>
+    <p class="text-muted">
+      I am from Venkatagiri and I love coding and design.
+      I mostly work with HTML, CSS and simple responsive layouts using only a mobile phone.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h3>Skills</h3>
+    <div class="skills-list">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>Responsive Design</span>
+      <span>Link-in-Bio Pages</span>
+      <span>Simple Business Sites</span>
+      <span>Python (Basics)</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h3>Projects</h3>
+    <p class="text-muted">Some of the pages I have created.</p>
+
+    <div class="projects">
+      <div class="project-card">
+        <h4>Link-in-Bio Page</h4>
+        <p>A clean link page for Instagram with multiple social links.</p>
+        <a href="#" target="_blank">View Demo</a>
+      </div>
+
+      <div class="project-card">
+        <h4>Personal Website</h4>
+        <p>Simple one page website for students with about, skills and contact.</p>
+        <a href="#" target="_blank">View Demo</a>
+      </div>
+
+      <div class="project-card">
+        <h4>Business Landing Page</h4>
+        <p>Landing page for a small local shop with services and WhatsApp contact.</p>
+        <a href="#" target="_blank">View Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h3>Contact</h3>
+    <p class="text-muted">Feel free to contact me for website work.</p>
+
+    <p class="contact-item">📩 Email: 
+      <a href="mailto:example@gmail.com">example@gmail.com</a>
+    </p>
+    <p class="contact-item">💬 WhatsApp: 
+      <a href="https://wa.me/91XXXXXXXXXX" target="_blank">Chat on WhatsApp</a>
+    </p>
+    <p class="contact-item">📷 Instagram: 
+      <a href="https://www.instagram.com/cs_webstudio" target="_blank">@cs_webstudio</a>
+    </p>
+  </section>
+
+  <footer>
+    © 2025 CS Web Studio · All rights reserved
+  </footer>
+
+</div>
+
+</body>
+</html>
